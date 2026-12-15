@@ -1,4 +1,8 @@
-# Nocturne
+<img src="logo.png" alt="" width="96">
+
+# Sonarel
+
+*Sonarel s’appelait Nocturne. Si tu l’as déjà installée, la mise à jour garde ta bibliothèque, tes playlists et tes réglages.*
 
 Un lecteur de musique pour Windows qui lit les fichiers de ton ordinateur, pensé pour écouter le soir et rester concentré.
 
@@ -6,8 +10,8 @@ Un lecteur de musique pour Windows qui lit les fichiers de ton ordinateur, pens�
 
 Sur la page [**dernière version**](https://github.com/nasradinedaoud5-png/Nocturne/releases/latest), prends l'un des deux fichiers :
 
-- `Nocturne-Setup-<version>.exe` : installateur (raccourcis sur le bureau et dans le menu Démarrer)
-- `Nocturne-<version>-portable.exe` : un seul fichier, sans installation
+- `Sonarel-Setup-<version>.exe` : installateur (raccourcis sur le bureau et dans le menu Démarrer)
+- `Sonarel-<version>-portable.exe` : un seul fichier, sans installation
 
 L'application n'est pas signée. Windows peut afficher « Windows a protégé votre ordinateur » : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 

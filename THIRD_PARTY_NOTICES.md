@@ -1,6 +1,6 @@
 # Third-party notices
 
-Nocturne is built with the open-source components below. Each keeps its own licence;
+Sonarel is built with the open-source components below. Each keeps its own licence;
 their licence texts ship with the packages (`node_modules/<package>/LICENSE`) and must be
 kept when the application is distributed.
 
