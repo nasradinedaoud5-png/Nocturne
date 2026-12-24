@@ -4,9 +4,11 @@
 
 *Sonarel s’appelait Nocturne. Si tu l’as déjà installée, la mise à jour garde ta bibliothèque, tes playlists et tes réglages.*
 
-Un lecteur de musique pour Windows qui lit les fichiers de ton ordinateur, pensé pour écouter le soir et rester concentré.
+Un lecteur de musique pour Windows et Android qui lit les fichiers de ton appareil, pensé pour écouter le soir et rester concentré.
 
 ## Télécharger
+
+### Windows
 
 Sur la page [**dernière version**](https://github.com/nasradinedaoud5-png/Nocturne/releases/latest), prends l'un des deux fichiers :
 
@@ -15,13 +17,26 @@ Sur la page [**dernière version**](https://github.com/nasradinedaoud5-png/Noctu
 
 L'application n'est pas signée. Windows peut afficher « Windows a protégé votre ordinateur » : clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 
+### Android
+
+Android 8 ou plus récent. Sur la page des [**versions Android**](https://github.com/nasradinedaoud5-png/Nocturne/releases?q=Android), prends le fichier `Sonarel-<version>.apk` de la plus récente, puis ouvre-le sur le téléphone.
+
+L'application n'est pas sur le Play Store. Android peut afficher ces messages :
+
+- « Installer des applications inconnues » : à autoriser une fois pour le navigateur ou le gestionnaire de fichiers utilisé.
+- « Application non vérifiée » (Play Protect) : Google ne connaît pas encore ce développeur. Appuie sur **Installer quand même**.
+
+Pour vérifier qu'un fichier vient bien de nous, l'empreinte SHA-256 du certificat de signature est `12557890e20ea59469f60cb2a85eaab915657502680623d4da3202f5ae0dba72`.
+
+À partir de la 1.9.0, une mise à jour s'installe par-dessus l'ancienne version, sans rien perdre. Depuis une version plus ancienne, fais d'abord une sauvegarde dans les paramètres, puis désinstalle et réinstalle.
+
 ## Ce qu'elle fait
 
 - Bibliothèque : titres, albums, artistes, playlists, favoris, historique, recherche
 - File d'attente, lecture aléatoire et répétition
 - Paroles synchronisées (fichiers .lrc, paroles du fichier audio, saisie, ou recherche en ligne au choix)
-- Aura : des points, des rangs et des badges en écoutant, avec tes statistiques, le tout sur ton ordinateur
-- Mise à jour en un clic (version installée)
+- Aura : des points, des rangs et des badges en écoutant, avec tes statistiques, le tout sur ton appareil
+- Mise à jour en un clic (Windows, version installée)
 - Égaliseur 5 bandes, élargisseur stéréo, ambiances sonores, minuteur de sommeil
 - Vue Immersion en plein écran
 - Sauvegarde et restauration de la bibliothèque
@@ -31,8 +46,26 @@ L'application n'est pas signée. Windows peut afficher « Windows a protégé vo
 
 ## Vie privée
 
-La musique et la bibliothèque restent sur l'ordinateur. Aucun compte, aucune clé. La recherche d'informations en ligne (iTunes, MusicBrainz, Cover Art Archive) est désactivée tant que tu ne l'actives pas dans les paramètres. Il en va de même pour l'annonce des nouvelles versions, qui interroge GitHub, et pour la recherche de paroles, qui envoie le titre et l'artiste à lrclib.net.
+Ta musique et ta bibliothèque restent sur ton appareil. Aucun compte à créer, aucune publicité.
+
+**Sur Windows et Android**, ces recherches sont désactivées tant que tu ne les actives pas dans les paramètres :
+
+- informations et pochettes : le titre et l'artiste sont envoyés à iTunes et MusicBrainz ; les pochettes viennent aussi de Cover Art Archive ;
+- paroles : le titre et l'artiste sont envoyés à lrclib.net.
+
+**L'annonce des nouvelles versions** interroge GitHub. Elle est désactivée au départ sur Windows, et activée au départ sur Android, où tu peux la couper dans les paramètres. Rien ne se télécharge sans ton accord.
+
+### Le compteur anonyme (Android seulement)
+
+Pour savoir combien de personnes utilisent l'application, la version Android appelle une adresse du service [GoatCounter](https://www.goatcounter.com) (`sonarel.goatcounter.com`), au plus une fois par jour.
+
+- **Ce qui est envoyé** : le nom de l'application et son numéro de version, par exemple `/android/1.13.2`.
+- **Ce que le compteur n'envoie jamais** : tes titres, tes fichiers, tes playlists, ton prénom, ni aucun identifiant du téléphone.
+- Comme pour toute requête Internet, GoatCounter voit l'adresse IP de la connexion.
+- Ce compteur ne peut pas être désactivé. La version Windows n'en a pas.
 
 ## Licence
 
-Tous droits réservés : voir [LICENSE](LICENSE). Composants tiers : [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Tous droits réservés : voir [LICENSE](LICENSE). Composants tiers de la version Windows : [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Composants tiers de la version Android : Jetpack Compose et Media3 (Apache 2.0), Haze (Apache 2.0), [TagLib](https://taglib.org) (LGPL 2.1 / MPL 1.1) par la bibliothèque [taglib de Kyant0](https://github.com/Kyant0/taglib) (Apache 2.0), police Outfit (SIL OFL 1.1), icônes Lucide (ISC).
