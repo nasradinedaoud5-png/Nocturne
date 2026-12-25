@@ -16,10 +16,16 @@ report before each public release (for example with `npx license-checker --produ
 | vite, @vitejs/plugin-react, @tailwindcss/vite | MIT |
 | music-metadata | MIT |
 | electron-updater | MIT |
+| taglib-wasm 2.5.1 (writes tags into audio files) | MIT; contains TagLib, LGPL-2.1-or-later / MPL-1.1 |
+| @msgpack/msgpack (used by taglib-wasm) | ISC |
 | buffer | MIT |
 | idb-keyval | Apache-2.0 |
 | lucide-react (icons) | ISC |
 | @fontsource/syne, @fontsource/plus-jakarta-sans, @fontsource/jetbrains-mono (fonts) | SIL Open Font License 1.1 |
+
+TagLib is used unmodified, as the separate file `resources/app.asar.unpacked/node_modules/taglib-wasm/dist/taglib-web.wasm`,
+which can be replaced by another build. Its licence text and the instructions to rebuild it are in the same package
+(`legal/COPYING.LGPL`, `NOTICE`).
 
 ## Build and packaging tools (`devDependencies`)
 

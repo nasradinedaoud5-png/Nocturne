@@ -34,6 +34,9 @@ Pour vérifier qu'un fichier vient bien de nous, l'empreinte SHA-256 du certific
 
 - Bibliothèque : titres, albums, artistes, playlists, favoris, historique, recherche
 - File d'attente, lecture aléatoire et répétition
+- Mini-lecteur toujours visible au-dessus des autres fenêtres (Windows)
+- Sélection de plusieurs titres à la fois, et « Ajouter des morceaux » depuis une playlist
+- Informations d'un titre (artiste, album, pochette…) modifiables, aussi dans le fichier d'origine
 - Paroles synchronisées (fichiers .lrc, paroles du fichier audio, saisie, ou recherche en ligne au choix)
 - Aura : des points, des rangs et des badges en écoutant, avec tes statistiques, le tout sur ton appareil
 - Mise à jour en un clic (Windows, version installée)
@@ -53,16 +56,20 @@ Ta musique et ta bibliothèque restent sur ton appareil. Aucun compte à créer,
 - informations et pochettes : le titre et l'artiste sont envoyés à iTunes et MusicBrainz ; les pochettes viennent aussi de Cover Art Archive ;
 - paroles : le titre et l'artiste sont envoyés à lrclib.net.
 
-**L'annonce des nouvelles versions** interroge GitHub. Elle est désactivée au départ sur Windows, et activée au départ sur Android, où tu peux la couper dans les paramètres. Rien ne se télécharge sans ton accord.
+**L'annonce des nouvelles versions** interroge GitHub. Elle est activée au départ, et tu peux la couper dans les paramètres. Rien ne se télécharge sans ton accord.
 
-### Le compteur anonyme (Android seulement)
+### Le compteur anonyme
 
-Pour savoir combien de personnes utilisent l'application, la version Android appelle une adresse du service [GoatCounter](https://www.goatcounter.com) (`sonarel.goatcounter.com`), au plus une fois par jour.
+Pour savoir combien de personnes utilisent l'application, Sonarel appelle une adresse du service [GoatCounter](https://www.goatcounter.com) (`sonarel.goatcounter.com`), au plus une fois par jour.
 
-- **Ce qui est envoyé** : le nom de l'application et son numéro de version, par exemple `/android/1.13.2`.
-- **Ce que le compteur n'envoie jamais** : tes titres, tes fichiers, tes playlists, ton prénom, ni aucun identifiant du téléphone.
+- **Ce qui est envoyé** : le nom de l'application et son numéro de version, par exemple `/android/1.13.2` ou `/pc/1.10.0`.
+- **Ce que le compteur n'envoie jamais** : tes titres, tes fichiers, tes playlists, ton prénom, ni aucun identifiant de ton appareil.
 - Comme pour toute requête Internet, GoatCounter voit l'adresse IP de la connexion.
-- Ce compteur ne peut pas être désactivé. La version Windows n'en a pas.
+- Ce compteur ne peut pas être désactivé. Sur Windows, il existe depuis la version 1.10.0.
+
+### Tes fichiers de musique (Windows)
+
+Quand tu modifies les informations d'un titre, Sonarel peut aussi les écrire dans le fichier d'origine. C'est activé au départ et se coupe dans la fenêtre du titre. Une copie de sécurité est gardée avant la première modification, avec un bouton pour remettre le fichier comme avant. Tout se passe sur ton ordinateur.
 
 ## Licence
 
